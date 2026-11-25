@@ -1,5 +1,7 @@
 # Where Did This `<div>` Come From?
 
+[![Watch the video](https://img.youtube.com/vi/wavUhyHLBq8/0.jpg)](https://www.youtube.com/watch?v=wavUhyHLBq8)
+
 A bidirectional source inspector for server-rendered Hiccup, shown at **Clojure/conj 2026**.
 
 The demo is a small recipe site with no JavaScript framework, build step, or network assets.
